@@ -1,0 +1,35 @@
+#pragma code_page(65001)
+
+// 图标资源：编号 1，与 VERSIONINFO 共用 ID
+1 ICON "netgate.ico"
+
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+FILEFLAGSMASK 0x3fL
+FILEFLAGS 0x0L
+FILEOS 0x40004L
+FILETYPE 0x1L
+FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "080404B0"
+        BEGIN
+            VALUE "FileDescription", "NetGate 应用网络访问控制"
+            VALUE "FileVersion", "1.0.0"
+            VALUE "InternalName", "NetGate"
+            VALUE "OriginalFilename", "NetGate.exe"
+            VALUE "ProductName", "NetGate"
+            VALUE "ProductVersion", "1.0.0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x804, 1200
+    END
+END
+
+#ifdef NETGATE_RELEASE
+1 24 "admin.manifest"
+#endif
