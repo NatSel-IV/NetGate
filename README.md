@@ -1,6 +1,6 @@
 # NetGate
 
-[下载 Windows x64 版](https://github.com/xiaowu520-4127/NetGate/releases/download/v1.0.0/NetGate-1.0.0-win64.zip) · [MIT](LICENSE)
+[下载 Windows x64 版](https://github.com/NatSel-IV/NetGate/releases/download/v1.0.0/NetGate-1.0.0-win64.zip) · [MIT](LICENSE)
 
 **Windows 应用网络控制工具**　·　Windows 10 / 11 x64　·　Rust　·　[English](README.en.md)
 
@@ -27,7 +27,7 @@
 | 查看流量 | 主行和子行显示上传、下载速率。底部“流量统计”显示最近 60 次采样、各应用本次运行累计值，可手动清零。 |
 | 后台运行 | 最小化默认收至托盘，左键恢复，右键退出。窗口关闭按钮直接退出。退出会解除实时断网和限速。 |
 | 自定义界面 | 在“设置”切换简体中文或 English、选择主题色。界面始终为浅色。 |
-| 检查更新 | 在设置填写公开仓库的 `xiaowu520-4127/NetGate`，可手动查询或开启启动检查。仅提示新版本，用户自行选择是否访问发布页。 |
+| 检查更新 | 在设置填写公开仓库的 `NatSel-IV/NetGate`，可手动查询或开启启动检查。仅提示新版本，用户自行选择是否访问发布页。 |
 
 ## 运行边界
 

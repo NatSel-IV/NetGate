@@ -1,6 +1,6 @@
 # NetGate
 
-[Download for Windows x64](https://github.com/xiaowu520-4127/NetGate/releases/download/v1.0.0/NetGate-1.0.0-win64.zip) · [MIT](LICENSE)
+[Download for Windows x64](https://github.com/NatSel-IV/NetGate/releases/download/v1.0.0/NetGate-1.0.0-win64.zip) · [MIT](LICENSE)
 
 **Per-app network controls for Windows 10 and 11 x64** · Rust · [简体中文](README.md)
 
@@ -23,7 +23,7 @@ Disconnect an app and its helpers, or expand the list to manage a single process
 - Set either speed to 0 for unlimited or at least 1 B/s for a limit. Blocks take precedence. Limits resume after unblocking. Leave hotkey fields blank to unbind.
 - **Traffic** shows the last 60 samples and resettable per-app totals. Monitoring starts by default and can be disabled in Settings.
 - Minimize to the tray, left-click to restore or right-click to exit. Closing the window exits and releases live controls. Settings include a light palette with preset and custom accents.
-- Optional update checks use a public GitHub `xiaowu520-4127/NetGate`. Checks are off by default and only notify you about stable releases. No automatic installation.
+- Optional update checks use a public GitHub `NatSel-IV/NetGate`. Checks are off by default and only notify you about stable releases. No automatic installation.
 
 ## Scope and privacy
 
